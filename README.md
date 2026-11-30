@@ -1,3 +1,9 @@
+# 2026-12-01-SwissTransfer
+  * [PHP Protector](https://www.swisstransfer.com/dl/01a22daf-462d-7770-a1ec-06783ff15361) ~ 345MB
+    Password: skyisveryblue1@#+
+  * [XAMPP-8.2](https://www.swisstransfer.com/dl/01a22e33-ca4d-7224-8e01-0282f74554f6) ~ 150MB
+    Password: skyisveryblue1@#+
+
 # 2026-11-25-SwissTransfer
   * [490-Firmware](https://www.swisstransfer.com/dl/01a2182b-ccca-72d0-80ac-9a5a849d1c36) ~ 140MB
     Password: skyisveryblue1@#+
