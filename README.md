@@ -1,4 +1,5 @@
 # 2026-12-02-SwissTransfer
+  * [SNADI-Inverter-Monitor](https://www.swisstransfer.com/dl/01a235ae-294d-7c14-a3bf-a43c7db58f25) ~ 12MB
   * [CodeIgnitor-Migration](https://www.swisstransfer.com/dl/01a234a7-5623-7c6e-97a3-1e24b150f418) ~ 75MB
   * [PHP Protector](https://www.swisstransfer.com/dl/01a22daf-462d-7770-a1ec-06783ff15361) ~ 345MB
     Password: skyisveryblue1@#+
