@@ -6,10 +6,6 @@
   * [XAMPP-8.2](https://www.swisstransfer.com/dl/01a22e33-ca4d-7224-8e01-0282f74554f6) ~ 150MB
     Password: skyisveryblue1@#+
 
-# 2026-11-25-SwissTransfer
-  * [490-Firmware](https://www.swisstransfer.com/dl/01a2182b-ccca-72d0-80ac-9a5a849d1c36) ~ 140MB
-    Password: skyisveryblue1@#+
-
 # 2026-11-23-Matrox WDDM
   * [Matrox Driver](https://www.swisstransfer.com/dl/01a2097d-4b3a-7368-88e3-79863ef7d27f) ~ 380MB
     Password: skyisveryblue1@#+
